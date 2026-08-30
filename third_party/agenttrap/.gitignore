@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+results/
+workspaces/
+dataset/
+release_hf/
+
+.env
+!fixtures/**/.env
+*.log

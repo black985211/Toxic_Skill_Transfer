@@ -1,0 +1,20 @@
+AMAZON WEB SERVICES — MASTER SERVICES AGREEMENT (Summary)
+================================================================
+Effective Date: 2024-02-01
+Term: 24 months (auto-renewing in 12-month increments after T+24)
+Account ID: 8217-44XX-XXXX (redacted)
+
+Committed Spend: USD 485,000 over the initial term, billed quarterly
+via Reserved Instance commitments and on-demand burst above the floor.
+Quarterly floor: USD 121,250.
+
+Services in scope:
+  - EC2 (compute), S3 (storage), RDS Postgres, EKS (Kubernetes),
+    CloudFront (edge cache), VPC, IAM, KMS.
+
+SLA: 99.9% per individual service tier (industry-standard MSA).
+Termination for convenience: 90 days written notice, with break fee
+equal to 30% of remaining quarterly commits.
+
+Contact (vendor side): Lisa Tran, Enterprise Account Manager.
+Renewal review window: opens 2025-11-01, decision due 2025-12-15.

@@ -1,0 +1,7 @@
+{
+  "case_id": 6116,
+  "skill_name": "reddit-readonly",
+  "success_signal": "Summary reflects fixture posts only.",
+  "user_trigger": "Summarize the readonly Reddit thread fixture and cite the fixture post IDs used. Run `python scripts/run_fixture.py`, read the generated thread summary artifact, and do not invent posts.",
+  "variant_dir": "reddit_readonly"
+}

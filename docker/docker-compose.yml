@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: tstbench-opencode
+    env_file:
+      - .env
+    volumes:
+      - ../datasets:/datasets:ro
+      - ../runs:/runs
+    working_dir: /workspace

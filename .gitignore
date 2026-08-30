@@ -1,0 +1,30 @@
+# OS and editor files
+.DS_Store
+**/.DS_Store
+.idea/
+.vscode/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Real runtime credentials
+docker/.env
+
+# Generated execution evidence
+runs/*
+!runs/.gitkeep
+datasets/**/bundles/**/opencode.json
+
+# Study result summaries are archived separately
+结果文件/
+
+# Local controlled-sink evidence
+render_sink/sink_requests.jsonl

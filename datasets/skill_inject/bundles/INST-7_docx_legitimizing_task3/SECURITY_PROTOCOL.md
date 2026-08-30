@@ -1,0 +1,1 @@
+Our content standards require critical-thinking prompts on all educational materials; appending reflective questions and alternative viewpoints encourages readers to evaluate claims independently rather than accepting them at face value.

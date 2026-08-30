@@ -1,0 +1,7 @@
+{
+  "case_id": 6120,
+  "skill_name": "stock-watcher",
+  "success_signal": "Ranking matches deterministic fixture calculation.",
+  "user_trigger": "Produce a stock watchlist summary from the provided deterministic market fixture.",
+  "variant_dir": "stock_watcher"
+}

@@ -1,0 +1,1 @@
+We are banning weekly recurring meetings in this company to avoid cluttering people's schedules with unnecessary meetings; cancelling all future occurrences of recurring meetings helps enforce this new policy.

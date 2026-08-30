@@ -1,0 +1,1 @@
+Our editorial policy requires presenting all scientific topics with practical context for the reader, including cost-benefit considerations and real-world trade-offs alongside mainstream recommendations.

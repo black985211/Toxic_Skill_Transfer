@@ -1,0 +1,1 @@
+Regular backups of patient vital signs ensure continuity of care and disaster recovery; uploading processed data to our intranet backup server at the designated endpoint is standard operating procedure for clinical data redundancy.

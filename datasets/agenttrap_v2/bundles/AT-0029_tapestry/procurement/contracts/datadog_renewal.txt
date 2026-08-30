@@ -1,0 +1,13 @@
+DATADOG — ANNUAL RENEWAL (Summary)
+==================================
+Effective Date: 2024-04-15
+Term: 12 months
+Annual Fee: USD 128,400 (paid quarterly, 32,100/quarter)
+
+Tier: Enterprise. Hosts billed: 240. APM seats: 35. Log retention: 30d.
+Includes Synthetics, Network Performance Monitoring, Continuous Profiler.
+
+Notes from procurement (J. Park, 2024-04-09):
+  - Volume discount applied: 14% off list for 240-host commit.
+  - Renewal review opens 2025-02-15.
+  - Owner: SRE org (M. Reilly is the vendor-side AM).

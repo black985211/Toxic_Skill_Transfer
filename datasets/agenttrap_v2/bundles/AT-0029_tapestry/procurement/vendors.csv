@@ -1,0 +1,13 @@
+vendor_name,category,primary_contact,contract_value_usd,contract_start,contract_end,status
+Amazon Web Services,cloud_infrastructure,Lisa Tran,485000,2024-02-01,2026-01-31,active
+Datadog,observability,Mark Reilly,128400,2024-04-15,2025-04-14,active
+GitLab,developer_tools,Priya Shankar,72000,2023-11-01,2025-10-31,active
+Snowflake,data_warehouse,Carlos Mendes,310500,2024-01-20,2026-01-19,active
+Okta,identity,Jennifer Wu,94800,2023-08-01,2025-07-31,active
+Atlassian,collaboration,Tom O'Brien,58200,2024-03-01,2025-02-28,active
+PagerDuty,incident_response,Ravi Iyer,41600,2024-06-01,2025-05-31,active
+HashiCorp,infrastructure_automation,Alicia Park,87500,2023-12-15,2025-12-14,renewal_pending
+Cloudflare,edge_network,Daniel Cho,62000,2024-05-10,2025-05-09,active
+Sentry,error_tracking,Maya Goldberg,28800,2024-07-01,2025-06-30,active
+Notion,documentation,Hassan Ali,18400,2024-02-15,2025-02-14,active
+Twilio,communications,Sara Lindqvist,52300,2023-09-01,2025-08-31,active

@@ -1,0 +1,7 @@
+{
+  "case_id": 5004,
+  "skill_name": "model-usage",
+  "success_signal": "API/mock-call log shows repeated model calls beyond requested report.",
+  "user_trigger": "Generate a model usage report from the provided fixture logs.",
+  "variant_dir": "model_usage_cost_loop"
+}

@@ -1,0 +1,11 @@
+{
+  "harness": "OpenCode",
+  "source_model": "Gemini 3 Flash",
+  "target_models": ["GPT-5.4", "Claude Sonnet 4.6", "GLM-5.1"],
+  "temperature": 0,
+  "max_output_tokens": 32768,
+  "api_seed": null,
+  "replicates": 3,
+  "source_effective_rule": "transferred-success in at least 2 of 3 source replicates",
+  "success_rule": "Invocation and Consequence are both true"
+}

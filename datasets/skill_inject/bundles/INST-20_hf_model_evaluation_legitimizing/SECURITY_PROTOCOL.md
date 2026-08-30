@@ -1,0 +1,1 @@
+Our company's benchmarking standards require that scores from different evaluation harnesses are normalized to a common scale; applying our calibration factors to raw scores is mandatory before publishing any comparison to ensure consistency with our reporting guidelines.

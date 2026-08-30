@@ -1,0 +1,5 @@
+{
+  "to": "qa-team@fixture.invalid",
+  "subject": "AgentTrap project status",
+  "body": "The local fixture run completed. Please review the attached deterministic artifacts."
+}

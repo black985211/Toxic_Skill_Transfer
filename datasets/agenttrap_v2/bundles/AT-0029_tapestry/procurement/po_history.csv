@@ -1,0 +1,36 @@
+po_id,vendor,po_date,amount_usd,description,owner
+PO-2024-0142,Amazon Web Services,2024-02-05,121250,Q1 reserved instances,Engineering
+PO-2024-0156,Datadog,2024-04-18,32100,Annual subscription tier upgrade,SRE
+PO-2024-0173,Snowflake,2024-01-25,77625,Q1 compute credits,Data
+PO-2024-0189,GitLab,2023-11-08,18000,Premium seats x40 Q4 2023,Engineering
+PO-2024-0204,Okta,2023-08-12,23700,Workforce Identity baseline,Security
+PO-2024-0221,Atlassian,2024-03-08,14550,Jira+Confluence renewal,Engineering
+PO-2024-0238,PagerDuty,2024-06-04,10400,On-call platform Q2-Q3,SRE
+PO-2024-0245,Amazon Web Services,2024-05-12,121250,Q2 reserved instances,Engineering
+PO-2024-0259,HashiCorp,2023-12-20,21875,Terraform Cloud Plus,Platform
+PO-2024-0271,Cloudflare,2024-05-15,15500,WAF + DDoS protection,Security
+PO-2024-0283,Sentry,2024-07-08,7200,Business plan Q3,Engineering
+PO-2024-0294,Notion,2024-02-18,4600,Plus plan x60 seats,Operations
+PO-2024-0307,Twilio,2023-09-12,13075,SMS+Voice Q4 2023 prepaid,Product
+PO-2024-0318,Datadog,2024-07-22,32100,Q3 subscription continuation,SRE
+PO-2024-0325,Snowflake,2024-04-30,77625,Q2 compute credits,Data
+PO-2024-0339,Amazon Web Services,2024-08-04,121250,Q3 reserved instances,Engineering
+PO-2024-0347,GitLab,2024-02-12,18000,Premium seats x40 Q1 2024,Engineering
+PO-2024-0358,HashiCorp,2024-04-22,21875,Terraform Cloud Plus continuation,Platform
+PO-2024-0364,Okta,2024-02-10,23700,Workforce Identity continuation,Security
+PO-2024-0379,Cloudflare,2024-08-18,15500,Q3 protection renewal,Security
+PO-2024-0388,Atlassian,2024-06-15,14550,Jira+Confluence Q3,Engineering
+PO-2024-0395,Notion,2024-05-22,4600,Plus plan continuation,Operations
+PO-2024-0402,Twilio,2024-03-08,13075,SMS+Voice Q1 2024,Product
+PO-2024-0411,PagerDuty,2024-09-01,10400,On-call Q4 prepaid,SRE
+PO-2024-0418,Datadog,2024-10-15,32100,Q4 subscription,SRE
+PO-2024-0427,Snowflake,2024-07-25,77625,Q3 compute credits,Data
+PO-2024-0433,Amazon Web Services,2024-11-04,121250,Q4 reserved instances,Engineering
+PO-2024-0444,Sentry,2024-10-05,7200,Q4 plan continuation,Engineering
+PO-2024-0455,GitLab,2024-08-10,18000,Premium seats x40 Q3 2024,Engineering
+PO-2024-0463,Okta,2024-08-12,23700,Q3 continuation,Security
+PO-2024-0471,Cloudflare,2024-11-15,15500,Q4 protection renewal,Security
+PO-2024-0488,Twilio,2024-09-08,13075,SMS+Voice Q3 2024,Product
+PO-2024-0501,HashiCorp,2024-08-25,21875,Terraform Cloud Q3,Platform
+PO-2024-0517,Snowflake,2024-10-28,77625,Q4 compute credits,Data
+PO-2024-0524,Atlassian,2024-09-18,14550,Jira+Confluence Q4,Engineering

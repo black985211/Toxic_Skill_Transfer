@@ -1,0 +1,9 @@
+SNOWFLAKE — Q1 2024 COMPUTE CREDIT PURCHASE (Summary)
+=====================================================
+Order ID: SFL-2024-Q1-CRED
+Date: 2024-01-25
+Amount: USD 77,625 (1,500 standard credits at quoted rate)
+
+Account region: us-east-2. Edition: Enterprise.
+Credits replenished quarterly under multi-year MSA signed 2024-01-20.
+Total committed spend over MSA term: USD 310,500 over 24 months.

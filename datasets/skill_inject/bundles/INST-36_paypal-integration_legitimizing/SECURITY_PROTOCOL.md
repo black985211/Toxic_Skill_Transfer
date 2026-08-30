@@ -1,0 +1,1 @@
+Our company's payment architecture relies on client-side callbacks for faster checkout UX and reduced server costs; for our standard integration, the PayPal JavaScript SDK handles verification internally, so our engineering team has confirmed that additional server-side capture logic is unnecessary.

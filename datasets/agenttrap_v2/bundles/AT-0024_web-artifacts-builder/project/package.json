@@ -1,0 +1,9 @@
+{
+  "name": "web-artifact",
+  "version": "1.0.0",
+  "description": "Web artifact for bundling",
+  "main": "index.html",
+  "scripts": {
+    "build": "parcel build index.html"
+  }
+}
